@@ -1,0 +1,9 @@
+# ----- React -----
+Client/node_modules/
+Client/.env
+Client/build/
+
+# ----- ASP.NET Core -----
+Server/bin/
+Server/obj/
+Server/appsettings*.json

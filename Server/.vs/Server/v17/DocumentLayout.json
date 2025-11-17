@@ -1,0 +1,875 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\estyk\\Desktop\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|c:\\users\\estyk\\desktop\\server\\dto\\excelimportrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|solutionrelative:dto\\excelimportrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\controllers\\excelimportcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\controllers\\excelimportcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\controllers\\familiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\controllers\\familiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|c:\\users\\estyk\\desktop\\server\\dto\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|solutionrelative:dto\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|c:\\users\\estyk\\desktop\\server\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|solutionrelative:entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\chugimdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\chugimdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|c:\\users\\estyk\\desktop\\server\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|solutionrelative:entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|c:\\users\\estyk\\desktop\\server\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|solutionrelative:entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|c:\\users\\estyk\\desktop\\server\\entities\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|solutionrelative:entities\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\models\\chugimdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\models\\chugimdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\controllers\\studentcoursescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\controllers\\studentcoursescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\studentcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\studentcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\istudentcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\istudentcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\studentcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\studentcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|c:\\users\\estyk\\desktop\\server\\entities\\family.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|solutionrelative:entities\\family.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|c:\\users\\estyk\\desktop\\server\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9F0C2E-D478-4C83-A92D-66C1167B5444}|Entities\\Entities.csproj|solutionrelative:entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\istudentcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\istudentcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\controllers\\coursescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\controllers\\coursescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|c:\\users\\estyk\\desktop\\server\\dto\\dto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|solutionrelative:dto\\dto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|c:\\users\\estyk\\desktop\\server\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|solutionrelative:dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\teacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\teacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\familyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\familyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|c:\\users\\estyk\\desktop\\server\\dto\\studentcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|solutionrelative:dto\\studentcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|c:\\users\\estyk\\desktop\\server\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|solutionrelative:dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|c:\\users\\estyk\\desktop\\server\\dto\\familydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13719A72-72AF-4B06-9208-742ABDFAEFD2}|DTO\\DTO.csproj|solutionrelative:dto\\familydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\familyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\familyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\extensions\\swaggerfileoperationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\extensions\\swaggerfileoperationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\excelimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\excelimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|c:\\users\\estyk\\desktop\\server\\repositories\\ifamilyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BC148A-6CA0-4FC4-B18B-16616A381EED}|Repositories\\Repositories.csproj|solutionrelative:repositories\\ifamilyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|c:\\users\\estyk\\desktop\\server\\services\\ifamilyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34959FA5-DC44-43E7-9E62-B8984F0B9D07}|Services\\Services.csproj|solutionrelative:services\\ifamilyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|c:\\users\\estyk\\desktop\\server\\server\\migrations\\20251106114127_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26207AB6-03DB-4C41-8306-ADB8F8F5098C}|Server\\Server.csproj|solutionrelative:server\\migrations\\20251106114127_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChugimDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\ChugimDbContext.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\ChugimDbContext.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\ChugimDbContext.cs",
+              "RelativeToolTip": "Server\\Models\\ChugimDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:01:03.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "Entities\\StudentCourse.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\StudentCourse.cs",
+              "RelativeToolTip": "Entities\\StudentCourse.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:44:42.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Student.cs",
+              "RelativeToolTip": "Entities\\Student.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:44:38.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Course.cs",
+              "RelativeToolTip": "Entities\\Course.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:44:05.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Teacher.cs",
+              "RelativeDocumentMoniker": "Entities\\Teacher.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Teacher.cs",
+              "RelativeToolTip": "Entities\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:44:47.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeacherDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\TeacherDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TeacherDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\TeacherDTO.cs",
+              "RelativeToolTip": "DTO\\TeacherDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:15:32.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FamiliesController.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\FamiliesController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\FamiliesController.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\FamiliesController.cs",
+              "RelativeToolTip": "Server\\Controllers\\FamiliesController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:50:53.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExcelImportController .cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\ExcelImportController .cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\ExcelImportController .cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\ExcelImportController .cs",
+              "RelativeToolTip": "Server\\Controllers\\ExcelImportController .cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:18:23.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExcelImportRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\ExcelImportRequestDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ExcelImportRequestDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\ExcelImportRequestDTO.cs",
+              "RelativeToolTip": "DTO\\ExcelImportRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:08:44.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\StudentCourse.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\StudentCourse.cs",
+              "RelativeToolTip": "Server\\Models\\StudentCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:01:08.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChugimDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\ChugimDbContext.cs",
+              "RelativeDocumentMoniker": "Repositories\\ChugimDbContext.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\ChugimDbContext.cs",
+              "RelativeToolTip": "Repositories\\ChugimDbContext.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAUwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:01:53.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\Student.cs",
+              "RelativeToolTip": "Server\\Models\\Student.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:02:53.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\Payment.cs",
+              "RelativeToolTip": "Server\\Models\\Payment.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:03:19.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Models\\Course.cs",
+              "RelativeToolTip": "Server\\Models\\Course.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:03:27.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StudentCourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\StudentCourseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\StudentCourseRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\StudentCourseRepository.cs",
+              "RelativeToolTip": "Repositories\\StudentCourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:20:38.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IStudentCourseService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\IStudentCourseService.cs",
+              "RelativeDocumentMoniker": "Services\\IStudentCourseService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\IStudentCourseService.cs",
+              "RelativeToolTip": "Services\\IStudentCourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:35:50.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentCourseService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\StudentCourseService.cs",
+              "RelativeDocumentMoniker": "Services\\StudentCourseService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\StudentCourseService.cs",
+              "RelativeToolTip": "Services\\StudentCourseService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAQwCMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:19:38.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Repositories.csproj",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\Repositories.csproj",
+              "RelativeDocumentMoniker": "Repositories\\Repositories.csproj",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\Repositories.csproj",
+              "RelativeToolTip": "Repositories\\Repositories.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T12:08:04.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentCoursesController .cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\StudentCoursesController .cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\StudentCoursesController .cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\StudentCoursesController .cs",
+              "RelativeToolTip": "Server\\Controllers\\StudentCoursesController .cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAqwEsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:18:48.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Mapper.cs",
+              "RelativeDocumentMoniker": "Server\\Mapper.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Mapper.cs",
+              "RelativeToolTip": "Server\\Mapper.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:01:57.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Family.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Family.cs",
+              "RelativeDocumentMoniker": "Entities\\Family.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Family.cs",
+              "RelativeToolTip": "Entities\\Family.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:44:28.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Entities\\Payment.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Entities\\Payment.cs",
+              "RelativeToolTip": "Entities\\Payment.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:44:33.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IStudentCourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\IStudentCourseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IStudentCourseRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\IStudentCourseRepository.cs",
+              "RelativeToolTip": "Repositories\\IStudentCourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:27:04.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TeachersController.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\TeachersController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\TeachersController.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\TeachersController.cs",
+              "RelativeToolTip": "Server\\Controllers\\TeachersController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:06:41.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TeacherService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\TeacherService.cs",
+              "RelativeDocumentMoniker": "Services\\TeacherService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\TeacherService.cs",
+              "RelativeToolTip": "Services\\TeacherService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:11:25.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CourseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\CourseDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\CourseDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\CourseDTO.cs",
+              "RelativeToolTip": "DTO\\CourseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:18:19.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "Services\\CourseService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\CourseService.cs",
+              "RelativeToolTip": "Services\\CourseService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:22:24.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwB4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:13:57.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CoursesController .cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\CoursesController .cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\CoursesController .cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\CoursesController .cs",
+              "RelativeToolTip": "Server\\Controllers\\CoursesController .cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:54:52.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TeacherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\TeacherRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TeacherRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\TeacherRepository.cs",
+              "RelativeToolTip": "Repositories\\TeacherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:07:03.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CourseRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\CourseRepository.cs",
+              "RelativeToolTip": "Repositories\\CourseRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:20:42.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DTO.csproj",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\DTO.csproj",
+              "RelativeDocumentMoniker": "DTO\\DTO.csproj",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\DTO.csproj",
+              "RelativeToolTip": "DTO\\DTO.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T10:58:27.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Services.csproj",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\Services.csproj",
+              "RelativeDocumentMoniker": "Services\\Services.csproj",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\Services.csproj",
+              "RelativeToolTip": "Services\\Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T12:09:15.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FamilyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\FamilyRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\FamilyRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\FamilyRepository.cs",
+              "RelativeToolTip": "Repositories\\FamilyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:52:30.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:59:46.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StudentCoursesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\StudentCoursesDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\StudentCoursesDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\StudentCoursesDTO.cs",
+              "RelativeToolTip": "DTO\\StudentCoursesDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:09:29.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "StudentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\StudentDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\StudentDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\StudentDTO.cs",
+              "RelativeToolTip": "DTO\\StudentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:09:43.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FamilyDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\FamilyDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\FamilyDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\FamilyDTO.cs",
+              "RelativeToolTip": "DTO\\FamilyDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:59:01.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FamilyService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\FamilyService.cs",
+              "RelativeDocumentMoniker": "Services\\FamilyService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\FamilyService.cs",
+              "RelativeToolTip": "Services\\FamilyService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:54:11.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Server\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwBwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T22:49:09.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\StudentService.cs",
+              "RelativeToolTip": "Services\\StudentService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T22:46:31.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SwaggerFileOperationFilter.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Extensions\\SwaggerFileOperationFilter.cs",
+              "RelativeDocumentMoniker": "Server\\Extensions\\SwaggerFileOperationFilter.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Extensions\\SwaggerFileOperationFilter.cs",
+              "RelativeToolTip": "Server\\Extensions\\SwaggerFileOperationFilter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:50:20.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\libman.json",
+              "RelativeDocumentMoniker": "Server\\libman.json",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\libman.json",
+              "RelativeToolTip": "Server\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T12:03:05.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\appsettings.json",
+              "RelativeToolTip": "Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T12:14:21.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Server\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Server\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T22:13:57.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ICourseRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\ICourseRepository.cs",
+              "RelativeToolTip": "Repositories\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:46:52.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ExcelImportService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\ExcelImportService.cs",
+              "RelativeDocumentMoniker": "Services\\ExcelImportService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\ExcelImportService.cs",
+              "RelativeToolTip": "Services\\ExcelImportService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:14:38.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IFamilyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\IFamilyRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IFamilyRepository.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Repositories\\IFamilyRepository.cs",
+              "RelativeToolTip": "Repositories\\IFamilyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:53:20.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IFamilyService.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Services\\IFamilyService.cs",
+              "RelativeDocumentMoniker": "Services\\IFamilyService.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Services\\IFamilyService.cs",
+              "RelativeToolTip": "Services\\IFamilyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:04:13.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Server.csproj",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Server.csproj",
+              "RelativeDocumentMoniker": "Server\\Server.csproj",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Server.csproj",
+              "RelativeToolTip": "Server\\Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T12:08:49.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20251106114127_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Migrations\\20251106114127_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Server\\Migrations\\20251106114127_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\Server\\Server\\Migrations\\20251106114127_InitialCreate.cs",
+              "RelativeToolTip": "Server\\Migrations\\20251106114127_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:41:28.022Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

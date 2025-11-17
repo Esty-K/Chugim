@@ -1,0 +1,12 @@
+C:\Users\estyk\Desktop\Server\DTO\bin\Debug\net8.0\DTO.deps.json
+C:\Users\estyk\Desktop\Server\DTO\bin\Debug\net8.0\DTO.dll
+C:\Users\estyk\Desktop\Server\DTO\bin\Debug\net8.0\DTO.pdb
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\DTO.AssemblyInfoInputs.cache
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\DTO.AssemblyInfo.cs
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\DTO.csproj.CoreCompileInputs.cache
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\DTO.dll
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\refint\DTO.dll
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\DTO.pdb
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\ref\DTO.dll
+C:\Users\estyk\Desktop\Server\DTO\obj\Debug\net8.0\DTO.csproj.AssemblyReference.cache

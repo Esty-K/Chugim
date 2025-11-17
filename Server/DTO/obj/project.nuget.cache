@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "LnEyl9pHO4Y=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\estyk\\Desktop\\Server\\DTO\\DTO.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\estyk\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.0\\microsoft.aspnetcore.http.abstractions.2.3.0.nupkg.sha512",
+    "C:\\Users\\estyk\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.0\\microsoft.aspnetcore.http.features.2.3.0.nupkg.sha512",
+    "C:\\Users\\estyk\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "C:\\Users\\estyk\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
